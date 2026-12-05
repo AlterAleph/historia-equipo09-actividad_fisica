@@ -13,4 +13,5 @@
 **Hallazgo principal:** Encontramos una correlación negativa moderada (r = -0,446) entre las horas de pantalla y las horas de sueño. Esto indica que un mayor tiempo frente a pantallas se relaciona con menos horas de sueño.
 
 **Historia en Tableau:** [Ver historia](https://public.tableau.com/views/09_actividad_fisica_DiegoMuozyNicolasLuzardo/Historia1?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-**Dashboard con IA:** [Ver historia](https://alteraleph.github.io/historia-equipo09-actividad_fisica/)
+
+**Dashboard con IA:** [Ver dashboard](https://alteraleph.github.io/historia-equipo09-actividad_fisica/)
